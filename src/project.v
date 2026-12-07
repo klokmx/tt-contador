@@ -22,7 +22,7 @@ module tt_um_danilo_contador (
         if(!rst_n)
             cuenta <= 8'd0;                 //reset: resgresa a 0
         else if(ui_in[0])
-            cuente <= cuenta + 8'd1;        //si la entrada 0 está en 1, cuenta
+            cuenta <= cuenta + 8'd1;        //si la entrada 0 está en 1, cuenta
     end
 
     assign uo_out = cuenta;    //la cuante sake por las 8 salidas
